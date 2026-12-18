@@ -1,0 +1,13 @@
+{
+  "id":"./",
+  "name":"ふしぎみなと探偵団",
+  "short_name":"ふしぎみなと",
+  "description":"ミルといっしょに、みなとの ふしぎを さがそう。",
+  "lang":"ja",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#fff5d9",
+  "theme_color":"#174e58",
+  "icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

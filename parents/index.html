@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保護者の方へ ｜ ふしぎみなと探偵団</title>
+<style>
+body{margin:auto;padding:4vw 6vw;max-width:42em;color:#344946;background:#fff9e9;font:17px/1.95 system-ui,sans-serif}
+h1,h2{color:#174e58;line-height:1.45}h1{font-size:clamp(24px,5vw,36px)}h2{font-size:1.24em;margin:2em 0 .4em;border-top:2px dashed #d5c5a1;padding-top:1em}
+a{display:inline-block;background:#174e58;color:white;padding:.5em 1.4em;border-radius:2em;text-decoration:none}
+aside{padding:1em;background:#e3efdd;border-radius:1em}
+small{overflow-wrap:anywhere}
+</style>
+<main>
+<a href="../">ゲームにもどる</a>
+<p>Tovemiru ／ 保護者の方へ ／ Ver.0.4.0</p>
+<h1>ふしぎみなと探偵団</h1>
+<p>5〜6歳向けの開発版です。キツネのミルと一緒に、港町の住民の困りごとを解決するお話です。時間制限はありません。遊びを終えるタイミングも、お子さんと一緒に決めてください。</p>
+<h2>初めての探偵さんへ</h2>
+<p>事務所で、小さな鈴を探しましょう。気になる物や住民に触れると、反応や会話が返ってきます。パン屋のポポから依頼を受けたら、地図で行きたい場所を選びます。手帳を開くと、聞いたことを何度でも確かめられます。</p>
+<h2>「どこが気になった？」と聞いてみる</h2>
+<p>レシピを届けた後は、広場で水の行き先を変えられます。水を出す前に「どこへ流れそう？」と聞き、一緒に結果を見てみてください。花壇への水やりや船遊びも好きなだけ楽しめます。噴水を直すと港の荷物を運べるようになり、配達後は広場で住民の好みを見ながらパンを分けるお茶会が始まります。</p>
+<p>子どもが探索の順番を決め、大人は必要なときに手助けする「ガイドされた遊び」（Guided Play）の考え方を取り入れています。まず、お子さんが指さす場所を一緒に眺めてください。迷ったら「手帳の紙と、この紙はどこが似ているかな？」と声をかけたり、ミルのヒントを試したりできます。</p>
+<p>紙の印と端の形を見比べ、予想を立ててかばんを開ける中で、注意を向ける場所を変えたり、別の可能性を試したりできるよう設計しています。手帳は覚えておく負担を軽くするためのものです。</p>
+<p>遊び終えたら、家の中でも「丸くて、しま模様のもの」など、特徴を二つ伝えて探し合ってみてください。今度はお子さんが出題する番です。</p>
+<h2>安全性と保存</h2>
+<p>ゲーム本体は広告、課金、ゲーム内アカウント、外部解析、カメラ・マイクを使用しません。進行状況と設定はこの端末のブラウザに保存されます。別の端末とは同期されません。サイトデータを削除すると進行状況も消えます。プライベートブラウズや容量不足では保存できないことがあります。同じゲームは一つのタブで開いてください。</p>
+
+<p>もう一度遊びたいときは、タイトルの「はじめから」を選んでください。保護者向けの確認を経て、進行状況、アルバム、飾り付けを初期化します。音量と動きの軽減設定は残ります。</p>
+<h2>オフラインで遊ぶには</h2>
+<aside id="status" role="status">ゲームの保存状況を確認しています。</aside>
+<p>初回は通信できる状態でタイトルを開き、上の表示を確認してください。準備が終わったら、ゲームのページを開き直してください。端末によってはブラウザの共有メニューやインストール機能からホーム画面に追加できます。更新するときは、通信できる状態でゲームとこのページのタブをすべて閉じ、再度開いてください。</p>
+<h2>設計の根拠と限界</h2>
+<p>本作は心理検査や発達評価を目的としていません。認知機能や知能の向上、発達促進、就学後の学習成果を保証するものではありません。本作固有の教育効果や対象年齢のお子さんの好みは未検証です。</p>
+<small>参考文献　Skene, K. et al. (2022). Can guidance during play enhance children's learning and development in educational contexts? A systematic review and meta-analysis. Child Development, 93(4), 1162–1180. DOI 10.1111/cdev.13730</small>
+<p>Tovrinea Studio　／　Tovemiru</p>
+<a href="../">ゲームにもどる</a>
+<section><h2>日本語音声と素材</h2>
+<p>重要な会話や手がかりは日本語の合成音声を同梱しています。ゲームの設定で音量を調整し、会話のスピーカーボタンで聞き直せます。音声未取得のときは、利用可能な端末内の日本語音声を補助として使用します。声の聞き取りやすさと読字前の子どもの利用については、今後も評価を続けます。</p>
+<p>日本語合成音声は Open JTalk と HTS Voice “Mei” を使用して制作しました。© 2009–2013 Nagoya Institute of Technology, Department of Computer Science. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · <a href="../voice/LICENSE.txt">音声モデルのライセンス表記</a></p>
+</section></main>
+<script>
+const statusBox = document.getElementById('status');
+const current = '0.4.0';
+const SW = navigator.serviceWorker;
+function show(text) { statusBox.textContent=text; }
+function verify(registration) {
+ if (!registration.active) return show('オフライン用データを取得しています。通信できる状態でお待ちください。');
+ if (registration.waiting) return show('更新版の準備ができました。ゲームと保護者ページをすべて閉じてから開き直してください。');
+ const channel = new MessageChannel();
+ const timeout = setTimeout(()=>{ channel.port1.close();show('この版のオフライン用データを確認できません。通信状態と、以前のタブが開いたままになっていないかを確認してください。'); },4000);
+ channel.port1.onmessage=({data})=>{
+  clearTimeout(timeout);
+  channel.port1.close();
+  show(data.ready && data.version===current ? 'ゲーム本体のオフライン用データは取得済みです。Ver.'+data.version :
+   'この版のオフライン用データの取得が完了していません。');
+ };
+ registration.active.postMessage('status-detail',[channel.port2]);
+}
+async function check() {
+ if (!SW) return show('このブラウザではオフライン用データを確認できません。');
+ const scope = new URL('../',location.href).href;
+ let registration = await SW.getRegistration('../');
+ if (registration?.scope!==scope) registration=await SW.register('../sw.js');
+ const watch = worker => worker?.addEventListener('statechange',()=>verify(registration));
+ watch(registration.installing);
+ watch(registration.waiting);
+ registration.addEventListener('updatefound',()=>watch(registration.installing));
+ verify(registration);
+}
+check().catch(()=>show('取得完了を確認できません。通信環境と空き容量を確認してください。'));
+</script>
+</html>
