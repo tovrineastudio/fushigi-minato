@@ -1,22 +1,22 @@
 // Change this release key with every asset update. Wait for previous clients to close.
 const prefix = 'tovemiru-02-' + encodeURIComponent(self.registration.scope) + '-';
 importScripts('./voice-files.js');
-const version = '0.4.0';
-const release = prefix + version + '-pages.1';
+const version = '0.5.0';
+const release = prefix + version + '-pages.6';
 const files = [
   './','./index.html','./style.css','./manifest.webmanifest','./icon.svg',
   './version.json','./parents/index.html','./voice-files.js','./voice/LICENSE.txt',
   ...self.voiceIds.map(id => './voice/' + id + '.mp3'),
-  ...['main','art','scene','state','audio','story','views','water','events'].map(name => './js/' + name + '.js')
+  ...['main','art','scene','state','audio','story','views','water','events','stage','office-scene','world-scenes','fx'].map(name => './js/' + name + '.js')
 ].map(path => new URL(path, self.registration.scope).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(release).then(cache =>
-    cache.addAll(files.map(url => new Request(url, {cache:'reload'})))));
+    cache.addAll(files.map(url => new Request(url, {cache:'reload'})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys
     .filter(key => key.startsWith(prefix) && key !== release)
-    .map(key => caches.delete(key)))));
+    .map(key => caches.delete(key)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', event => {
   const req = event.request;
